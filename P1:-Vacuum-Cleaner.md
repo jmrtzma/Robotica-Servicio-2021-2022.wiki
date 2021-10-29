@@ -15,7 +15,5 @@ Para llevar a cabo esta dilatación de obstáculos he usado OpenCV y lo que en r
 ### Discretización del mapa 
 Continuará...
 
-## Resultado
-
 ## Autor
 Javier Martínez ([jmrtzma](https://github.com/jmrtzma))
