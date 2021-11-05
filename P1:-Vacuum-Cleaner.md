@@ -21,12 +21,10 @@ La lógica que yo he seguido es la siguiente:
 3. En caso de no estar en un punto de no retorno comprueba si tiene una casilla libre a su lado con prioridad: NORTE, ESTE, SUR, OESTE (del mundo).
 4. Gira hacia la primera casilla libre
 
-#### Aproximación de BSA sin puntos de no retorno.
 A continuación podemos ver una demo de lo que sería el algoritmo BSA hasta toparse con un punto de no retorno.
 
 ![](https://github.com/jmrtzma/Robotica-Servicio-2021-2022/blob/main/wiki/P1/algoritmo_sin_RP.gif)
 
-#### Problema de los puntos de no retorno
 Una vez hemos identificado que nos encontramos en un punto de no retorno tenemos que movernos hacia la casilla libre más cercana. Para saber cuál es esa casilla lo que haremos será ir guardándonos las posibles casillas de retorno a medida que vamos avanzado con la aspiradora. Podemos verlo de forma gráfica en el siguiente GIF.
 
 ![](https://github.com/jmrtzma/Robotica-Servicio-2021-2022/blob/main/wiki/P1/algoritmo_con_RP.gif)
