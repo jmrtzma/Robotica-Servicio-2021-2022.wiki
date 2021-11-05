@@ -31,6 +31,7 @@ Una vez hemos identificado que nos encontramos en un punto de no retorno tenemos
 
 Las casillas verdes son aquellas casillas que el robot se va guardando como posibles puntos de retorno y la casilla roja que sale al final es aquella que ha calculado como más cercana, esta será a la que se moverá para desde ahí comenzar una nueva espiral.
 
+Continuará...
 
 ## Autor
 Javier Martínez ([jmrtzma](https://github.com/jmrtzma))
