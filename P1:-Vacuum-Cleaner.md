@@ -31,6 +31,8 @@ Una vez hemos identificado que nos encontramos en un punto de no retorno tenemos
 
 Las casillas verdes son aquellas casillas que el robot se va guardando como posibles puntos de retorno y la casilla roja que sale al final es aquella que ha calculado como más cercana, esta será a la que se moverá para desde ahí comenzar una nueva espiral.
 
+El desarrollo del algoritmo se me ha ido complicando y he visto la solución propuesta por Carlos Caminero en su [memoria](https://github.com/Carlosalpha1/robotica_servicio/wiki/P1:-Vaccum-Cleaner-Localization) y finalmente me he decidido a abandonar esta forma de resolver los puntos de no retorno. Voy a resolverlo usando un algoritmo de búsqueda, en este caso BFS tal como explica Carlos. Esta manera de resolver el problema me parece mucho más rápida y efectiva.
+
 Continuará...
 
 ## Autor
