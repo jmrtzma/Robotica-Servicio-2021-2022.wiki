@@ -12,7 +12,7 @@ Nuestra aspiradora posee un mapa del entorno que va a limpiar y lo primero que d
 Para llevar a cabo esta dilatación de obstáculos he usado OpenCV y lo que en realidad he hecho ha sido erosionar el mapa png original. De esta manera podemos aumentar el diámetro de las zonas negras del mapa, quedando como resultado el mapa que podemos ver a continuación.
 ![](https://github.com/jmrtzma/Robotica-Servicio-2021-2022/blob/main/wiki/P1/mapa_erosionado.png)
 
-### Movimiento de alto nivel. Algoritmo BSA.
+### Movimiento espiral de alto nivel. Algoritmo BSA.
 El algoritmo que usaremos para realizar el movimiento de nuestra aspiradora será el Backtracking Spiral Algorithm (BSA) que resumidamente consiste en cubrir un espacio total realizando movimientos en espiral. Lo he llamado "movimiento de alto nivel" porque aquí nos centraremos sólo en la lógica del algoritmo y no en cómo moveremos físicamente a la aspiradora. A partir de ahora sólo pensaremos en "avanzar casillas".
 
 La lógica que yo he seguido es la siguiente (se repite en forma de bucle):
@@ -34,6 +34,8 @@ Una vez hemos identificado que nos encontramos en un punto de no retorno tenemos
 Las casillas verdes son aquellas casillas que el robot se va guardando como posibles puntos de retorno y la casilla roja que sale al final es aquella que ha calculado como más cercana, esta será a la que se moverá para desde ahí comenzar una nueva espiral.
 
 El desarrollo del algoritmo se me ha ido complicando y he visto la solución propuesta por Carlos Caminero en su [memoria](https://github.com/Carlosalpha1/robotica_servicio/wiki/P1:-Vaccum-Cleaner-Localization) y finalmente me he decidido a abandonar esta forma de resolver los puntos de no retorno. Voy a resolverlo usando un algoritmo de búsqueda, en este caso BFS tal como explica Carlos. Esta manera de resolver el problema me parece mucho más rápida y efectiva.
+
+### Algoritmo de búsqueda BFS. Puntos de retorno.
 
 Continuará...
 
