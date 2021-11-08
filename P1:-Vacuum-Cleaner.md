@@ -22,6 +22,7 @@ La lógica que yo he seguido es la siguiente (se repite en forma de bucle):
 4. Gira hacia la primera casilla libre escogida en el punto anterior.
 
 * **Algoritmo BSA sin puntos de no retorno**
+
 A continuación podemos ver una demo de lo que sería el algoritmo BSA hasta toparse con un punto de no retorno.
 
 ![](https://github.com/jmrtzma/Robotica-Servicio-2021-2022/blob/main/wiki/P1/algoritmo_sin_RP.gif)
