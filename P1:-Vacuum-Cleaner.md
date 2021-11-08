@@ -15,11 +15,11 @@ Para llevar a cabo esta dilatación de obstáculos he usado OpenCV y lo que en r
 ### Movimiento de alto nivel. Algoritmo BSA.
 El algoritmo que usaremos para realizar el movimiento de nuestra aspiradora será el Backtracking Spiral Algorithm (BSA) que resumidamente consiste en cubrir un espacio total realizando movimientos en espiral. Lo he llamado "movimiento de alto nivel" porque aquí nos centraremos sólo en la lógica del algoritmo y no en cómo moveremos físicamente a la aspiradora. A partir de ahora sólo pensaremos en "avanzar casillas".
 
-La lógica que yo he seguido es la siguiente:
+La lógica que yo he seguido es la siguiente (se repite en forma de bucle):
 1. Avanza hacia delante mientras tenga camino libre
 2. Si no puede avanzar más comprueba si está en un punto de no retorno (más adelante abordaremos ese caso).
 3. En caso de no estar en un punto de no retorno comprueba si tiene una casilla libre a su lado con prioridad: NORTE, ESTE, SUR, OESTE (del mundo).
-4. Gira hacia la primera casilla libre
+4. Gira hacia la primera casilla libre escogida en el punto anterior.
 
 A continuación podemos ver una demo de lo que sería el algoritmo BSA hasta toparse con un punto de no retorno.
 
