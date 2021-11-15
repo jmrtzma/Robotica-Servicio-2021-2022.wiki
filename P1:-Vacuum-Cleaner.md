@@ -50,8 +50,8 @@ Podemos ver coloreadas de amarillo las rutas que genera BFS cada vez que la aspi
 Una vez que tenemos programado el algoritmo de alto nivel, debemos integrar este con la aspiradora real. Para ello debemos cambiar aquella abstracción de "avanzar una casilla" por mover los motores de la aspiradora para avanzar los píxeles de dicha casilla.
 
 Se nos presentan dos problemas:
-* Las coordenadas del mapa no se corresponden con las del mundo.
-* Tenemos que implementar control en velocidad en vez de en posición.
+* **Las coordenadas del mapa no se corresponden con las del mundo.**
+* **Tenemos que implementar control en velocidad en vez de en posición.**
 
 #### Transformar las coordenadas del mundo en coordenadas de nuestro mapa.
 En primer lugar cada uno tiene su sistema de coordenadas situado de forma distinta.
@@ -64,7 +64,7 @@ Como podemos ver necesitamos realizar una traslación y una rotación de uno de 
 
 Donde alpha es el ángulo que queremos girar el sistema de coordenadas (osea pi/2) y (tx,ty) es la traslación que queremos imponer. Por último s es una escala. Esto es debido a que el mapa tiene unas dimensiones de 480x480 píxeles y el mundo en Gazebo unas dimensiones de 10x10 metros. Por lo tanto cada metro del mundo son 48 píxeles en nuestro mapa y eso hay que tenerlo en cuenta en la transformación.
 
-## Implementación del control en velocidad
+#### Implementación del control en velocidad
 Gracias al apartado anterior poseemos las coordenadas en el mapa de la aspiradora como de la posición destino de la siguiente celdilla. Entonces para generar el movimiento que nos guíe hacia dicha celdilla lo que he hecho es crear un controlador proporcional.
 
 En el caso que nos tenemos que desplazar hacia el frente utilizo como error la posición objetivo menos la posición actual y en el caso en el que tenemos que girar a la aspiradora utilizo como error de mi controlador el yaw objetivo menos el yaw actual.
