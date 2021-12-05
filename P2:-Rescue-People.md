@@ -43,11 +43,28 @@ Sin embargo, esta solución me dió también problemas. El dron no seguía estri
 ![](https://github.com/jmrtzma/Robotica-Servicio-2021-2022/blob/main/wiki/P2/inicio_espiral.gif)
 
 ### Detección de rostros
-Para llevar a cabo la detección de rostros usaré Haar Cascades de Opencv. Esta solución funciona muy bien pero tiene un problema, sólo es capaz de detectar caras si se encuentran en vertical debido a la forma en las que este método las detecta.
+Para llevar a cabo la detección de rostros usaré **Haar Cascades de Opencv**. Esta solución funciona muy bien pero tiene un problema, sólo es capaz de detectar caras si se encuentran en **vertical** debido a la forma en las que este método las detecta.
 
-Para resolver esto lo que haremos será rotar la imagen 90 grados iterativamente y en cada una de esas iteraciones comprobar si hay alguna cara. En caso de que se haya detectado una cara se pinta la imagen con el recuadro delimitador y se vuelve a rotar esta a su posición original para mostrarla por pantalla.
+Para resolver esto lo que haremos será **rotar** la imagen **90 grados** iterativamente y en cada una de esas iteraciones comprobar si hay alguna cara. En caso de que se haya detectado una cara se pinta la imagen con el recuadro delimitador y se vuelve a rotar esta a su posición original para mostrarla por pantalla.
 
 ![](https://github.com/jmrtzma/Robotica-Servicio-2021-2022/blob/main/wiki/P2/cara_detectada.png)
+
+Cada una de las **personas** detectadas las **almacenaré** en una **lista** de Python. Estas personas de la lista contendrán la **posición** en la que se encuentran y una **imagen** tomada desde el dron. Tener almacenadas tanto la **posición** de la persona como una **imagen** suya facilitará la posterior labor de rescate.
+
+Lo que en realidad guardaré en dicha lista serán **Person** como esta:
+~~~
+class Person():
+    def __init__(self, pos, img):
+        self.pos = pos
+        self.img = img
+~~~
+
+Además tener estos datos guardados me permitirá **no repetir** la detección de una misma persona. Cada vez que vaya a guardar una miraré si ya se encuentra registrada en mi lista (comprobando para ello su posición).
+
+### Volver a la lancha
+Una vez que el **yaw rate** del dron es muy cercano a 0 decido acabar la exploración. Lo hago en ese momento porque si el **yaw rate** es muy cercano a 0 significa que ya ha hecho una espiral suficientemente grande para cubrir toda la zona.
+
+Entonces en ese momento usando el **controlador por posición** volveré a la zona de la lancha y una vez allí aterrizaré gracias al método **HAL.land()**.
 
 ## Autor
 Javier Martínez ([jmrtzma](https://github.com/jmrtzma))
