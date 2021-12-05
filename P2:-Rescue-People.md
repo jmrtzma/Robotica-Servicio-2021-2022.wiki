@@ -66,5 +66,9 @@ Una vez que el **yaw rate** del dron es muy cercano a 0 decido acabar la explora
 
 Entonces en ese momento usando el **controlador por posición** volveré a la zona de la lancha y una vez allí aterrizaré gracias al método **HAL.land()**.
 
+## Resultado
+
+Vídeo.
+
 ## Autor
 Javier Martínez ([jmrtzma](https://github.com/jmrtzma))
