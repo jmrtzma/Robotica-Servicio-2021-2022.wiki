@@ -40,9 +40,14 @@ Podemos ver representada con un color distinto cada trayectoria hasta cambiar de
  
 Sin embargo, esta solución me dió también problemas. El dron no seguía estrictamente una trayectoria en forma de espiral, siempre acumulaba error por los acelerones y frenazos. Entonces lo que finalmente decidí hacer fue decrementar iterativamente el **yaw rate** muy poco a poco de forma lineal. De esta manera conseguía una trayectoria mucho más perfecta.
 
-### Detección de rostros
+![](https://github.com/jmrtzma/Robotica-Servicio-2021-2022/blob/main/wiki/P2/inicio_espiral.gif)
 
-(TODO)
+### Detección de rostros
+Para llevar a cabo la detección de rostros usaré Haar Cascades de Opencv. Esta solución funciona muy bien pero tiene un problema, sólo es capaz de detectar caras si se encuentran en vertical debido a la forma en las que este método las detecta.
+
+Para resolver esto lo que haremos será rotar la imagen 90 grados iterativamente y en cada una de esas iteraciones comprobar si hay alguna cara. En caso de que se haya detectado una cara se pinta la imagen con el recuadro delimitador y se vuelve a rotar esta a su posición original para mostrarla por pantalla.
+
+![](https://github.com/jmrtzma/Robotica-Servicio-2021-2022/blob/main/wiki/P2/cara_detectada.png)
 
 ## Autor
 Javier Martínez ([jmrtzma](https://github.com/jmrtzma))
