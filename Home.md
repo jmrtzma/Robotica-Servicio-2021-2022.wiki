@@ -8,6 +8,7 @@ Las prácticas realizadas forman parte de la plataforma [Unibotics](https://unib
 ## Prácticas
 * Práctica 0: Follow Line (Hola mundo).
 * Práctica 1: Localized Vacuum Cleaner.
+* Práctica 2: Recue People.
 
 ## Autor
 Javier Martínez ([jmrtzma](https://github.com/jmrtzma))
