@@ -68,7 +68,7 @@ Entonces en ese momento usando el **controlador por posición** volveré a la zo
 
 ## Resultado
 
-Vídeo.
+[![](https://github.com/jmrtzma/Robotica-Servicio-2021-2022/blob/main/wiki/P2/video.png)](https://youtu.be/foKoBaHe30I)
 
 ## Autor
 Javier Martínez ([jmrtzma](https://github.com/jmrtzma))
