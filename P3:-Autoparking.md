@@ -61,7 +61,7 @@ Este último estado nos servirá para colocar el coche en el medio exacto del hu
 
 ## Resultado
 
-![](https://github.com/jmrtzma/Robotica-Servicio-2021-2022/blob/main/wiki/P3/video.png)
+[![](https://github.com/jmrtzma/Robotica-Servicio-2021-2022/blob/main/wiki/P3/video.png)](https://youtu.be/JZdpIv1PXWc)
 
 ## Autor
 
