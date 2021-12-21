@@ -1,5 +1,3 @@
-![](https://github.com/jmrtzma/Robotica-Servicio-2021-2022/blob/main/wiki/P3/portada.png)
-
 ## Introducción
 El objetivo de esta nueva práctica es programar un algoritmo reactivo que realice lo siguiente: buscar un aparcamiento libre y aparcar en dicho hueco libre encontrado. Todo esto será programado ayudándonos de las lectura de un láser delantero, trasero y lateral, además de la orientación del automóvil.
 
