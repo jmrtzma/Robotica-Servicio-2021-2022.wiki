@@ -58,3 +58,11 @@ Usaremos la orientación para comprobar que nos encontramos bien posicionados, p
 Este último estado nos servirá para colocar el coche en el medio exacto del hueco. Usaremos un controlador proporcional que usará como error la diferencia entre la distancia del rayo central (90) del láser trasero menos la distancia del rayo central (90) del láser delantero. El controlador retornará le velocidad lineal del coche. Una vez que el error sea muy cercano a 0 daremos finalmente como aparcado al coche.
 
 ![](https://github.com/jmrtzma/Robotica-Servicio-2021-2022/blob/main/wiki/P3/aproach5.gif)
+
+## Resultado
+
+![](https://github.com/jmrtzma/Robotica-Servicio-2021-2022/blob/main/wiki/P3/video.png)
+
+## Autor
+
+Javier Martínez ([jmrtzma](https://github.com/jmrtzma))
